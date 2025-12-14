@@ -1,0 +1,321 @@
+body{
+    background-color: #1F1B2D;
+    font-family: khmer os bttamtbang;
+}
+.navbar{
+    border-bottom: 1px solid rgba(255, 255, 255, 0.279);
+    /* background-color: #1F1B2D; */
+}
+.navbar-brand img{
+    width: 40px;
+}
+.nav-link{
+    color: white;
+    font-family: khmer os battambang;
+}
+.nav-link i{
+    font-size: 13px;
+}
+
+.logo-title{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.search-label{
+    height: 45px;
+}
+.search-label input{
+    outline: none;
+    border: 0;
+    border-radius: 5px 0px 0px 5px;
+}
+.search-label .btn{
+    width: 70px;
+    border-radius: 0 5px 5px 0px;
+}
+.search-label .btn i{
+    font-size: 25px;
+    padding-top: 5px;
+}
+.share{
+    transition: 0.5s;
+    font-size: 13px;
+}
+.share:hover{
+    margin-top: -10px;
+}
+.btn-go{
+    font-family: khmer os battambang;
+    font-weight: bold;
+    transition: 0.5s;
+    font-size: 18px;
+}
+.btn-go:hover{
+    transform: scale(1.1);
+}
+.about-web h5{
+    font-family: khmer os battambang;
+    font-weight: bold;
+}
+.about-web p{
+    font-family: khmer os;
+    letter-spacing: 0.5px;
+    line-height: 30px;
+    color: rgb(224, 224, 224);
+}
+.sp1{
+    font-family: calibri;
+    font-weight: bold;
+    font-size: 23px;
+    color: white;
+}
+footer p{
+    color: rgb(201, 201, 201);
+}
+footer a{
+    text-decoration: none;
+    color: white;
+}
+
+/* home paeg */
+.dropdown-toggle::after {
+    content: none;
+}
+.navbar .category {
+    background-color: grey;
+}
+.dropdown{
+    cursor: pointer;
+}
+
+.category{
+    font-family: khmer os battambang;
+}
+.dropdown-menu{
+    background-color: rgba(0, 0, 0, 0.363);
+    display: none;
+    border: 1px solid white;
+}
+.dropdown-item{
+    color: bisque;
+    transition: 0.5s;
+}
+.dropdown-item:hover{
+    background-color: rgba(255, 0, 0, 0);
+    color: #6610f2;
+    border: 1px solid bisque;
+    border-radius: 5px;
+}
+.nav-link{
+    transition: 0.5s;
+}
+.nav-link:hover{
+    color: #6610f2;
+}
+input{
+    border: 0;
+    outline: none;
+    font-family: khmer os;
+    font-size: 14px;
+}
+.carousel{
+    height: 100vh;
+    /* border: 1px solid white; */
+}
+.carousel-inner{
+    height: 100vh;
+}
+.slider{
+    width: 100%;
+    height: 100%;
+}
+.slider img{
+    width: 100%;
+    height: 100vh;
+}
+/* main{
+    height: 500vh;
+    background-color: red;
+} */
+.container-fluid{
+    height: 100vh;
+}
+.carousel-control-prev, .carousel-control-next{
+    width: 10vh;
+}
+.carousel-control-prev-icon, .carousel-control-next-icon{
+    background-color: rgba(255, 255, 255, 0.272);
+}
+.slider-overlay{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.so1{
+    width: 100%;
+    height: 60vh;
+}
+.so2{
+    width: 100%;
+    height: 40vh;
+}
+.so2 h2{
+    text-shadow: 1px 5px 5px #1F1B2D;
+    color: white;
+}
+.so2 p{
+    color: white;
+    text-shadow: 1px 5px 5px #1F1B2D;
+    font-family: khmer os battambang;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+
+}
+.type{
+    background-color: #6610f2;
+    height: 100%;
+}
+.so2 p i{
+    color: yellow;
+}
+.hr1{
+    border: 1px solid rgba(255, 255, 255, 0.651);
+}
+.trend-title, .lastest-title{
+    font-family: khmer os battambang;
+}
+.trend{
+    height: 200px;
+    position: relative;
+    overflow: hidden;
+    transition: 0.5s;
+}
+.trend:hover{
+    box-shadow: 0 0 5px 5px #3b2eb0;
+}
+.trend img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+    position: absolute;
+    transition: 0.5s;
+}
+.trend:hover img{
+    transform: scale(1.1);
+}
+.overlay{
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+.ol{
+    width: 100%;
+    height: 100%;
+}
+.ol1, .ol2{
+    width: 100%;
+    height: 100px;
+}
+.ol2 p{
+    margin-top: 100px;
+    transition: 0.5s;
+    color: white;
+    background-color: #1F1B2D;
+}
+.trend:hover .ol2 p{
+    margin-top: 0;
+}
+.card{
+    background-color: #1F1B2D;
+    box-shadow: 0px 0px 1px 1px  black;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: 0.5s;
+    font-family: khmer os battambang;
+}
+.card:hover{
+    box-shadow: 0 0 5px 5px #3b2eb0;
+}
+.card .card-img {
+    height: 250px;
+    overflow: hidden;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.card-img img{
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+    
+}
+.card .card-img:hover img{
+    transform: scale(1.1);
+}
+.card{
+    color: white;
+}
+.card-title{
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    font-size: 15px;
+    
+}
+.card-text{
+    font-size: 12px;
+    height: 23px;
+}
+.card-text i{
+    color: yellow;
+}
+.btn-card{
+    background-color: rgb(87, 87, 87);
+    font-size: 12px;
+}
+
+/* movie page */
+
+.navbar-movie{
+    background-color: #1F1B2D;
+}
+.control-btn a{
+    font-size: 11px;
+    background-color: grey;
+    border-radius: 50%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (min-width: 992px) {
+    .dropdown:hover .dropdown-menu {
+        display: block;
+    }
+    .dropdown-menu{
+        transition: 0.5s;
+    }
+}
+@media (max-width: 768px) { 
+    .carousel-control-prev, .carousel-control-next{
+        width: 5vh;
+    }
+}
+@media (max-width: 1024px) { 
+    .carousel-control-prev, .carousel-control-next{
+        width: 5vh;
+    }
+}
